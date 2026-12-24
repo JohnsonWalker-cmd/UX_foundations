@@ -14,7 +14,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | An employer looking under "Certificates" finds nothing, and once under Results has three portals to choose from with no basis for choosing. |
 | **Heuristic, and the breach** | 2, Match Between the System and the Real World. An employer's word for the job is "verify a certificate", but the site files it as a result service with numbered labels, so the menu follows WAEC's internal split, not the visitor's task. |
 | **Conditions** | Phone, 1/1 (menu labels are static). |
-| **Evidence** | `evidence/H2-02.png` |
+| **Evidence** | [H2-02.png](evidence/H2-02.png) |
 
 ## 3. User Control and Freedom
 
@@ -28,7 +28,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | Every return to the home page costs a dismissal before the user can continue, and on a phone the whole screen is covered until they do. |
 | **Heuristic, and the breach** | 3, User Control and Freedom. The user's choice to dismiss the notice, including pressing "I Understand", is not kept, so the user cannot leave the interruption behind. |
 | **Conditions** | Phone (3) and laptop (1), 4/4 home loads in the same browser session. On 24 December the notice read “Notice 1 of 4” and appeared on both home loads. Persistence after “I Understand” was not retested. |
-| **Evidence** | `evidence/H3-01.png` |
+| **Evidence** | [H3-01.png](evidence/H3-01.png) |
 
 ## 4. Consistency and Standards
 
@@ -42,7 +42,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | A candidate on a phone has to zoom and pan to fill in each field and hit a 7 px button on the page that shows their WASSCE result. |
 | **Heuristic, and the breach** | 4, Consistency and Standards. Phone web pages are expected to fit the screen width; this one renders as a shrunken desktop page, so none of the platform's touch-size or text-size conventions apply. |
 | **Conditions** | Phone, 2/2. The laptop renders it readably. Not tested on results day. |
-| **Evidence** | `evidence/H4-01.png` |
+| **Evidence** | [H4-01.png](evidence/H4-01.png) |
 
 ### H4-07 — E-Verifier labels one sign-in field both “Email” and “Username”
 
@@ -66,7 +66,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | A 2027 private candidate looking on the Timetables page does not find their timetable unless they already know to look inside the registration portal. |
 | **Heuristic, and the breach** | 6, Recognition Rather than Recall. The timetable is only reachable by someone who remembers that it lives in a separate registration site; the page built for timetables does not show it. |
 | **Conditions** | Laptop 1/1; Timetables page checked on phone and laptop 2/2. |
-| **Evidence** | `evidence/H6-02.png` |
+| **Evidence** | [H6-02.png](evidence/H6-02.png) |
 
 ## 7. Flexibility and Efficiency of Use
 
@@ -80,7 +80,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | A WASSCE candidate has to zoom and pan sideways to read one row of their timetable. |
 | **Heuristic, and the breach** | 7, Flexibility and Efficiency of Use. Reading one exam date takes repeated zooming and panning, and the faster path (downloading the file) is hidden behind an unlabelled menu. |
 | **Conditions** | Phone, 1/1 for the landscape PDF; the portrait PDF did not show the problem. Download menu seen on laptop 1/1. |
-| **Evidence** | `evidence/H7-03.png`, `evidence/H7-03-2.png` (zoomed, cropped), `evidence/H7-03-3.png` (download menu) |
+| **Evidence** | [H7-03.png](evidence/H7-03.png), [H7-03-2.png](evidence/H7-03-2.png) (zoomed, cropped), [H7-03-3.png](evidence/H7-03-3.png) (download menu) |
 
 ## 8. Aesthetic and Minimalist Design
 
@@ -94,7 +94,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | The candidate reads the correction instructions through less than half a screen, with the logo over the words. |
 | **Heuristic, and the breach** | 8, Aesthetic and Minimalist Design. A logo and title occupy more of the screen than the instructions the page exists to deliver. |
 | **Conditions** | Phone, 2/2. |
-| **Evidence** | `evidence/H8-01.png`, `evidence/H8-01-2.png` |
+| **Evidence** | [H8-01.png](evidence/H8-01.png), [H8-01-2.png](evidence/H8-01-2.png) |
 
 
 ### H8-04 — reCAPTCHA badge covers the end of buttons
@@ -107,7 +107,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | Part of a button label is hidden behind the badge. |
 | **Heuristic, and the breach** | 8, Aesthetic and Minimalist Design. A fixed element with no task value sits on top of task content. |
 | **Conditions** | Phone, 3/3. |
-| **Evidence** | `evidence/H8-04.png` |
+| **Evidence** | [H8-04.png](evidence/H8-04.png) |
 
 ## 10. Help and Documentation
 
@@ -121,7 +121,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | A candidate cannot purchase the required voucher through this link. Other sellers were not ruled out. |
 | **Heuristic, and the breach** | 10, Help and Documentation. The only instruction says "buy a scratch card" without saying where, and the one link that would show where returns a 404. |
 | **Conditions** | Phone 3/3 (banner); phone and laptop (no buy route on waecgh.org). |
-| **Evidence** | `evidence/H10-01.png` (404), `evidence/H10-01-2.png` (outlets, 2013), `evidence/H10-01-3.png` (FAQ) |
+| **Evidence** | [H10-01.png](evidence/H10-01.png) (404), [H10-01-2.png](evidence/H10-01-2.png) (outlets, 2013), [H10-01-3.png](evidence/H10-01-3.png) (FAQ) |
 
 
 ### H10-02 — Correction steps exist only inside a collapsed panel on a separate portal
@@ -134,4 +134,4 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 | **User impact** | A candidate with a wrong entry is sent in a circle by the FAQ, and the real steps refer to a module they cannot locate, with a bank visit at the end. |
 | **Heuristic, and the breach** | 10, Help and Documentation. The FAQ points back to the site it is on, and the one set of steps names a "Penalty module" without saying where to find it. |
 | **Conditions** | Phone. (a) 1/1, (b) 1/1 (static text). Candidate login not used. |
-| **Evidence** | `evidence/H10-02.png` (FAQ), `evidence/H10-02-2.png` (panel) |
+| **Evidence** | [H10-02.png](evidence/H10-02.png) (FAQ), [H10-02-2.png](evidence/H10-02-2.png) (panel) |
