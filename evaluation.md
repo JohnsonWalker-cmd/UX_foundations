@@ -1,6 +1,6 @@
 # WAEC Ghana: heuristic evaluation
 
-Ten distinct findings across the five tasks in the brief. First pass 23 December 2026; selected observations rechecked on 24 December, signed out, on Chromium: Android phone emulation at 390 x 844 and a laptop comparison. Start at https://waecgh.org/ and dismiss the Public Notice where shown. No real candidate data or transactions.
+Ten distinct findings across the five tasks in the brief. First pass 23 December 2026; selected observations rechecked on 24 December, signed out. We tested on a phone and a laptop. Recorded mobile measurements used a 390 x 844 emulated viewport. Start at https://waecgh.org/ and dismiss the Public Notice where shown. No real candidate data or transactions.
 
 ## 2. Match Between the System and the Real World
 
@@ -56,7 +56,7 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 
 ## 6. Recognition Rather than Recall
 
-### H6-02 — The only 2027 timetable is on the private registration portal
+### H6-02 — 2027 BECE private timetable missing from the public list
 
 | Field | |
 |---|---|
@@ -117,10 +117,10 @@ Ten distinct findings across the five tasks in the brief. First pass 23 December
 |---|---|
 | **Where** | waecgh.org (menu, tiles, FAQ, search), then `RESULT CHECKER → "WASSCE (School and Private)" → yellow "You can buy your Result Checker voucher [Here]" banner` (URL: https://waecghmomo.vatebra.com/services/purchase/RCK). Also waecdirect "Scratchcard Outlets" (/outlets.htm). |
 | **Task** | "I want to buy a checker PIN." |
-| **What happened** | The FAQ says "Buy a scratch card and log on to www.waecgh.org." with no place to buy. The waecdirect banner (an image about 6 px tall on the phone, no alt text) leads to "Server Error / 404 - File or directory not found." (3/3 on 23 December; the banner and MoMo advert both returned 404 again on 24 December). "Scratchcard Outlets" lists 10 WAEC branch offices, not vendors, with "Copyright WAEC(Ghana), 2013". Stopped here; nothing bought. |
+| **What happened** | The FAQ says "Buy a scratch card and log on to www.waecgh.org." with no place to buy. The waecdirect banner (an image about 6 px tall on the phone, no alt text) leads to "Server Error / 404 - File or directory not found." (3/3 on 23 December; the banner and MoMo advert both returned 404 again on 24 December). "Scratchcard Outlets" lists 10 WAEC branch offices, with "Copyright WAEC(Ghana), 2013". Stopped here; nothing bought. |
 | **User impact** | A candidate cannot purchase the required voucher through this link. Other sellers were not ruled out. |
 | **Heuristic, and the breach** | 10, Help and Documentation. The only instruction says "buy a scratch card" without saying where, and the one link that would show where returns a 404. |
-| **Conditions** | Phone 3/3 (banner); phone and laptop (no buy route on waecgh.org). |
+| **Conditions** | Banner: 3/3 on 23 December. Neither tested advert reached checkout on 24 December. |
 | **Evidence** | [H10-01.png](evidence/H10-01.png) (404), [H10-01-2.png](evidence/H10-01-2.png) (outlets, 2013), [H10-01-3.png](evidence/H10-01-3.png) (FAQ) |
 
 

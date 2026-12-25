@@ -2,7 +2,7 @@
 
 Two problems take priority on the results journey: the checker voucher link stops before checkout, and the WASSCE form shrinks on a phone. Six findings can wait; two are polish.
 
-Scope: ten findings from five public journeys, 23 December 2026, with a targeted recheck on 24 December. The first verification portal explains institutional account requests in its FAQ; missing account guidance is not counted. Phone observations used emulation, not a physical handset. Stage calls identify where an issue could have been caught; support calls and missed deadlines are risks, not measured outcomes. See [evaluation and screenshots](evaluation.md).
+Scope: ten findings from five public journeys, 23 December 2026, with a targeted recheck on 24 December. The first verification portal explains institutional account requests in its FAQ; missing account guidance is not counted. We tested on a phone and a laptop. Recorded mobile measurements used an emulated viewport. Stage calls identify where an issue could have been caught; support calls and missed deadlines are risks, not measured outcomes. See [evaluation and screenshots](evaluation.md).
 
 ## Must resolve before build work proceeds
 
@@ -58,7 +58,7 @@ Scope: ten findings from five public journeys, 23 December 2026, with a targeted
 | **Tier reasoning** | Private candidates can find instructions on the registration portal, but waiting leaves FAQ readers to locate that route themselves before the deadline. |
 
 
-### H6-02 — The only 2027 timetable is on the private registration portal
+### H6-02 — 2027 BECE private timetable missing from the public list
 
 | | |
 |---|---|
@@ -76,6 +76,8 @@ Scope: ten findings from five public journeys, 23 December 2026, with a targeted
 
 
 ### H7-03 — Landscape timetable PDF cannot be read at phone width; download is in an overflow menu
+
+[After one zoom: cropped timetable columns](evidence/H7-03-2.png)
 
 | | |
 |---|---|
